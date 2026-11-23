@@ -1,0 +1,123 @@
+###########################################################
+### Sun Joo Jang — academic website
+### Built on Beautiful Jekyll (https://beautifuljekyll.com), loaded as a
+### remote theme so this repository only holds content, not theme code.
+###########################################################
+
+remote_theme: daattali/beautiful-jekyll@6.0.1
+
+# Name of website
+title: Sun Joo Jang
+
+# Your name to show in the footer
+author: Sun Joo Jang
+
+###############################################
+# --- List of links in the navigation bar --- #
+###############################################
+
+navbar-links:
+  Home: ""
+  Research: "research"
+
+################
+# --- Logo --- #
+################
+
+# Square image shown in the navigation bar.
+# Uncomment after adding a photo at assets/img/avatar.jpg
+#avatar: "/assets/img/avatar.jpg"
+round-avatar: true
+
+#####################################
+# --- Footer social media links --- #
+#####################################
+
+social-network-links:
+  email: "ansley@snu.ac.kr"
+  ORCID: "0000-0002-7655-1744"
+
+###########################
+# --- General options --- #
+###########################
+
+# Add the website title to the title of every page
+title-on-all-pages: true
+
+# No blog on this site, so no search button or page-edit button
+post_search: false
+edit_page_button: false
+
+share-links-active:
+  twitter: false
+  facebook: false
+  linkedin: false
+
+navbar-var-length: false
+
+keywords: "psychiatric mental health nursing,workplace bullying,shift work,social jetlag,nurse mental health,Seoul National University"
+
+######################################
+# --- Colours / background image --- #
+######################################
+
+page-col: "#FFFFFF"
+text-col: "#404040"
+link-col: "#1E6F72"
+hover-col: "#0085A1"
+navbar-col: "#EAEAEA"
+navbar-text-col: "#404040"
+navbar-border-col: "#DDDDDD"
+footer-col: "#EAEAEA"
+footer-text-col: "#777777"
+footer-link-col: "#404040"
+footer-hover-col: "#0085A1"
+
+################
+# --- Misc --- #
+################
+
+date_format: "%B %-d, %Y"
+
+#################################################################################
+# --- You don't need to touch anything below here (but you can if you want) --- #
+#################################################################################
+
+url: "https://icedcoffeesunjoo.github.io"
+baseurl: ""
+
+timezone: "Asia/Seoul"
+markdown: kramdown
+highlighter: rouge
+permalink: /:year-:month-:day-:title/
+paginate: 5
+
+kramdown:
+  input: GFM
+
+defaults:
+  -
+    scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      comments: false
+      social-share: false
+  -
+    scope:
+      path: ""
+    values:
+      layout: "page"
+
+exclude:
+  - CHANGELOG.md
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
+
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-remote-theme
