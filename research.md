@@ -2,6 +2,7 @@
 layout: page
 title: Research
 subtitle: Peer-reviewed publications
+share-description: Peer-reviewed publications by Sun Joo Jang, 2019-2026, on nurse mental health, workplace bullying, social jetlag, and psychiatric mental health nursing.
 ---
 
 Sixty peer-reviewed articles, listed newest first. An asterisk (\*) marks the
@@ -10,7 +11,9 @@ page through the DOI where one could be resolved.
 
 A full CV is available on request: [ansley@snu.ac.kr](mailto:ansley@snu.ac.kr).
 
-## 2026
+**Jump to:** [2026](#y2026) · [2025](#y2025) · [2024](#y2024) · [2023](#y2023) · [2022](#y2022) · [2021](#y2021) · [2020](#y2020) · [2019](#y2019)
+
+## 2026 {#y2026}
 
 - H. Lee, S. J. Jang, S. J. Chung. [Psychometric Validation of the Korean Version of the Professional Bereavement Scale among Tertiary Hospital Nurses](https://doi.org/10.1155/jonm/1180779). *Journal of Nursing Management*, 2026, Article ID 1180779.
 - M. S. Jang, S. J. Chung, H. Lee, S. J. Jang\*. [The Role of Type D Personality in Predicting Moral Disengagement Among University Students](https://doi.org/10.1016/j.actpsy.2026.107137). *Acta Psychologica*, 267, Article ID 107137.
@@ -23,7 +26,7 @@ A full CV is available on request: [ansley@snu.ac.kr](mailto:ansley@snu.ac.kr).
 - H. Kim, J. Kim, H. XU, J. Jung, S. Kang, S. J. Jang. [Feasibility of Ontology-Guided Structuring of Stress Information from Narrative Text: An Exploratory Study Using Large Language Models](https://doi.org/10.1177/20552076261435838). *Digital Health*, accepted.
 - H. Kim, S. Kim, S. J. Jang. [Caring partnership: A concept analysis with Newman's theoretical perspective](https://doi.org/10.1002/nop2.70548). *Nursing Open*, 13(4), e70548.
 
-## 2025
+## 2025 {#y2025}
 
 - S. J. Jang, H. Lee, S. J. Chung. [Developmental outcomes and caregiving burdens among children and adolescents of parents with schizophrenia spectrum disorders: A systematic review](https://doi.org/10.1111/inm.70192). *International Journal of Mental Health Nursing*, 34(6), e70192.
 - S. J. Jang, E. Kim, H. Lee. [Fostering healthier interpersonal dynamics: A mentalization-based anti-bullying program for ICU nurses](https://doi.org/10.1155/jonm/3192349). *Journal of Nursing Management*, 2025(1), Article ID 3192349.
@@ -34,13 +37,13 @@ A full CV is available on request: [ansley@snu.ac.kr](mailto:ansley@snu.ac.kr).
 - M. S. Jang, D. J. Choi, S. J. Jang. [Factors affecting perfectionistic self-presentation among ICU nurses, focusing on pride and impostor phenomenon](https://doi.org/10.1111/nhs.70260). *Nursing & Health Sciences*, 27(4), e70260.
 - J-I. Kim, J-H. Park, H. Y. Kim, M. Yu, S. J. Jang, Y. Jang, S. Jun. [A review of domestic and international contexts for establishing a communication platform for early-career nurse scientists](https://doi.org/10.4040/jkan.25041). *Journal of Korean Academy of Nursing*, 55(2), 317–325.
 
-## 2024
+## 2024 {#y2024}
 
 - I. Jang, S. J. Chang, and S. J. Jang. [Factors influencing hospital nurses’ workplace bullying experiences-focusing on meritocracy belief, emotional intelligence and organizational culture: A cross-sectional study](https://doi.org/10.1155/2024/1637066). *Journal of Nursing Management*, 2024(1), 1637066.
 - K. R. Hwang, M. Lee, S. J. Jang\*. [Social jetlag and body mass index among shift-working nurses in Korea: A cross-sectional study](https://doi.org/10.1111/2047-3095.12410). *International Journal of Nursing Knowledge*, 35(2), 195-202.
 - S. J. Chung, S. J. Jang, H. Lee. [Validation of the sustainability attitudes in nursing survey-2 for nurses: A cross-sectional study](https://doi.org/10.1016/j.nepr.2024.103898). *Nurse Education in Practice*, 75, 103898.
 
-## 2023
+## 2023 {#y2023}
 
 - S. J. Chung, S. J. Jang, H. Lee. [Eco-anxiety and environmental sustainability interest: A secondary data analysis](https://doi.org/10.1111/inm.13150). *International Journal of Mental Health Nursing*, 32(6), 1462-1472.
 - H. Lee and S. J. Jang\*. [Associations between type D personality, moral disengagement, and cyber aggression among university students](https://doi.org/10.1007/s12144-021-02578-7). *Current Psychology*, 42, 12648-12660.
@@ -51,7 +54,7 @@ A full CV is available on request: [ansley@snu.ac.kr](mailto:ansley@snu.ac.kr).
 - S. J. Jang, E. Kim, H. Lee. [Effects of personality traits and mentalization on workplace bullying experiences among intensive care unit nurses](https://doi.org/10.1155/2023/5360734). *Journal of Nursing Management*, 5360734.
 - S. J. Jang, S. J. Chung, H. Lee. [Validation of the climate change anxiety scale for Korean adults](https://doi.org/10.1155/2023/9718834). *Perspectives in Psychiatric Care*, 9718834.
 
-## 2022
+## 2022 {#y2022}
 
 - H. Youn, M. Lee, S. J. Jang\*. [Person-centred care among intensive care unit nurses: A cross-sectional study](https://doi.org/10.1016/j.iccn.2022.103293). *Intensive and Critical Care Nursing*, 73, 103293.
 - S. J. Jang, E. H. Kim, H. Lee. [Moral sensitivity and personcentered care among mental health nurses in South Korea: A cross-sectional study](https://doi.org/10.1111/jonm.13554). *Journal of Nursing Management*, 30(7), 2227-2235.
@@ -70,7 +73,7 @@ A full CV is available on request: [ansley@snu.ac.kr](mailto:ansley@snu.ac.kr).
 - S. Yoon et al. [Comparing Emotional Valence Scores of Twitter Posts from Manual Coding and Machine Learning Algorithms to Gain Insights to Refine Interventions for Family Caregivers of Persons with Dementia](https://doi.org/10.3233/shti220710). *Studies in Health Technology and Informatics*.
 - H. Lee et al. [Comparing Themes Extracted via Topic Modeling and Manual Content Analysis: Korean-Language Discussions of Dementia on Twitter](https://doi.org/10.3233/shti220704). *Studies in Health Technology and Informatics*, 295, 230-233.
 
-## 2021
+## 2021 {#y2021}
 
 - J-I. Kim, Y. Im, J-E. Song, S. J. Jang. [Healthcare considerations for special populations during the COVID-19 pandemic: A Review](https://doi.org/10.4040/jkan.21156). *Journal of Korean Academy of Nursing*, 51(5), 511-524.
 - H. Lee and S. J. Jang\*. [Effects of flipped learning-based simulation for nursing students: a retrospective survey](https://doi.org/10.1111/inm.12885). *International Journal of Mental Health Nursing*, 30(5), 1263-1273.
@@ -79,14 +82,14 @@ A full CV is available on request: [ansley@snu.ac.kr](mailto:ansley@snu.ac.kr).
 - H. S. Kim, S. J. Jang, J-I. Kim. [Integrated and person-centered nursing in the era of the 4th industrial revolution](https://doi.org/10.4040/jkan.51301). *Journal of Korean Academy of Nursing*, 51(3), 261-264.
 - Kim et al. [Psychometric comparisons of measures of eHealth literacy using a sample of Korean older adults](https://doi.org/10.1111/opn.12369). *International Journal of Older People Nursing*, 16(3), e12369.
 
-## 2020
+## 2020 {#y2020}
 
 - M-Y. Cho and S. J. Jang\*. [Nurses’ knowledge, attitude, and fall prevention practices at south Korean hospitals: a cross-sectional survey](https://doi.org/10.21203/rs.3.rs-20233/v3). *BMC Nursing*, 108.
 - S. Yu et al. [Analysis of Research Topics and Trends in the Journal of Korean Academy of Nursing to Improve Its International Influence](https://doi.org/10.4040/jkan.20167). *Journal of Korean Academy of Nursing*, 50(4), 501-512.
 - Yang et al. [Comparing Factors Associated With eHealth Literacy Between Young and Older Adults](https://doi.org/10.3928/00989134-20200707-02). *Journal of Gerontological Nursing*, 46(8), 46-56.
 - Kim et al. [Development of caring as a human science: 50 years of history of the Korean society of nursing science](https://doi.org/10.4040/jkan.20142). *Journal of Korean Academy of Nursing*, 50(3), 313-332.
 
-## 2019
+## 2019 {#y2019}
 
 - S. J. Chang and S. J. Jang\*. [Social jetlag and quality of life among nursing students: A cross-sectional study](https://doi.org/10.1111/jan.13857). *Journal of Advanced Nursing*, 75(7), 1418-1426.
 - Y. Kim and S. J. Jang\*. [Nurses' organizational communication satisfaction, emotional labor, and prosocial service behavior: A cross-sectional study](https://doi.org/10.1111/nhs.12586). *Nursing & Health Sciences*, 21(2), 223-230.
