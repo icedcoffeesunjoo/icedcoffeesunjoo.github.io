@@ -49,6 +49,13 @@ their work.
 | Assistant Professor, Eulji University | 2014–2018 |
 | Nurse and unit manager, Seoul National University Hospital | 1998–2014 |
 
+### Lab
+
+Graduate students and collaborators in my lab share a workspace for tracking
+thesis progress, lab meetings, and seminars:
+[Lab workspace](https://script.google.com/macros/s/AKfycbxE4f_EPbNTExSgatIgEYoaM0idqwkC_TZZDp33kXgRKYPsCQFf92xjyBNPqFUWfwml/exec)
+(for lab members; Google sign-in required).
+
 ### Contact
 
 College of Nursing, Seoul National University, Seoul, Republic of Korea

@@ -5,7 +5,7 @@ subtitle: Peer-reviewed publications
 share-description: Peer-reviewed publications by Sun Joo Jang, 2019-2026, on nurse mental health, workplace bullying, social jetlag, and psychiatric mental health nursing.
 ---
 
-Sixty peer-reviewed articles, listed newest first. An asterisk (\*) marks the
+Sixty-two peer-reviewed articles, listed newest first. An asterisk (\*) marks the
 papers on which I am the corresponding author. Titles link to the publisher's
 page through the DOI where one could be resolved.
 
@@ -15,6 +15,8 @@ A full CV is available on request: [ansley@snu.ac.kr](mailto:ansley@snu.ac.kr).
 
 ## 2026 {#y2026}
 
+- J. Kim, H. Choi, S. J. Jang. [Factors Associated With Colleague Solidarity Among Hospital Nurses: Shame-Proneness, Guilt-Proneness, and Mentalization](https://doi.org/10.1155/jonm/4832980). *Journal of Nursing Management*, 2026(1), Article ID 4832980.
+- H. Lee, S. J. Chung, Y. H. Oh, S. J. Jang\*. [Validation of the Korean version of the Toxic Leadership Behaviors of Nurse Managers Scale: a cross-sectional study](https://doi.org/10.1186/s12912-026-05619-3). *BMC Nursing*, Early view.
 - H. Lee, S. J. Jang, S. J. Chung. [Psychometric Validation of the Korean Version of the Professional Bereavement Scale among Tertiary Hospital Nurses](https://doi.org/10.1155/jonm/1180779). *Journal of Nursing Management*, 2026, Article ID 1180779.
 - M. S. Jang, S. J. Chung, H. Lee, S. J. Jang\*. [The Role of Type D Personality in Predicting Moral Disengagement Among University Students](https://doi.org/10.1016/j.actpsy.2026.107137). *Acta Psychologica*, 267, Article ID 107137.
 - Y. H. Oh, Y-J. Son, S. J. Jang\*, H. Lee\*. [The impact of nurses’ perfectionistic self-presentation and toxic leadership of nurse managers on workplace incivility: a cross-sectional study](https://doi.org/10.1186/s12912-025-04289-x). *BMC Nursing*, 25, Article ID 131.
