@@ -2,6 +2,7 @@
 layout: page
 title: Sun Joo Jang
 subtitle: Associate Professor, College of Nursing, Seoul National University
+share-description: Sun Joo Jang, PhD, RN. Psychiatric mental health nurse and researcher at Seoul National University studying nurses' mental health, workplace bullying, and shift work.
 ---
 
 I am a psychiatric mental health nurse and researcher at the College of Nursing,
