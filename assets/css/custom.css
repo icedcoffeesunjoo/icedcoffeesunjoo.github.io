@@ -1,0 +1,13 @@
+/* Site-specific overrides on top of the Beautiful Jekyll theme. */
+
+/* Page title (e.g. "Sun Joo Jang", "Research"): the theme default is
+   3.125rem on phones and 5rem on wider screens, which is too large here. */
+body .intro-header .page-heading h1 {
+  font-size: 2.125rem;
+}
+
+@media (min-width: 768px) {
+  body .intro-header .page-heading h1 {
+    font-size: 2.75rem;
+  }
+}
