@@ -5,7 +5,7 @@ subtitle: Peer-reviewed publications
 share-description: Peer-reviewed publications by Sun Joo Jang, 2019-2026, on nurse mental health, workplace bullying, social jetlag, and psychiatric mental health nursing.
 ---
 
-Sixty-two peer-reviewed articles, listed newest first. An asterisk (\*) marks the
+Sixty-three peer-reviewed articles, listed newest first. An asterisk (\*) marks the
 papers on which I am the corresponding author. Titles link to the publisher's
 page through the DOI where one could be resolved.
 
@@ -15,6 +15,7 @@ A full CV is available on request: [ansley@snu.ac.kr](mailto:ansley@snu.ac.kr).
 
 ## 2026 {#y2026}
 
+- H. Park, S. J. Jang\*. [Mentalization, Resilience, and Work-Related Well-Being in Parents of Children with Pediatric Cancer: A Cross-Sectional Study](https://doi.org/10.1111/nhs.70462). *Nursing & Health Sciences*, in press.
 - J. Kim, H. Choi, S. J. Jang. [Factors Associated With Colleague Solidarity Among Hospital Nurses: Shame-Proneness, Guilt-Proneness, and Mentalization](https://doi.org/10.1155/jonm/4832980). *Journal of Nursing Management*, 2026(1), Article ID 4832980.
 - H. Lee, S. J. Chung, Y. H. Oh, S. J. Jang\*. [Validation of the Korean version of the Toxic Leadership Behaviors of Nurse Managers Scale: a cross-sectional study](https://doi.org/10.1186/s12912-026-05619-3). *BMC Nursing*, Early view.
 - H. Lee, S. J. Jang, S. J. Chung. [Psychometric Validation of the Korean Version of the Professional Bereavement Scale among Tertiary Hospital Nurses](https://doi.org/10.1155/jonm/1180779). *Journal of Nursing Management*, 2026, Article ID 1180779.
